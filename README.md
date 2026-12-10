@@ -93,15 +93,13 @@ not that interesting:
 
 AI Stuff:
 
-[ChatGPT](https://chatgpt.com/de-DE/download/)
-
 [Claude](https://claude.com/download)
+
+[ChatGPT](https://chatgpt.com/de-DE/download/)
 
 [Antigravity](https://antigravity.google)
 
-[Windsurf](https://devin.ai/download/)
-
-[Cursor](https://cursor.com/de/download)
+[Hermes Agent](https://hermesagent.com/)
 
 Optional:
 
