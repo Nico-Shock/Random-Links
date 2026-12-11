@@ -26,6 +26,8 @@ Windows Apps:
 
 [To Do](https://apps.microsoft.com/detail/9nblggh5r558?hl=de-DE&gl=DE)
 
+[Obsidian](https://obsidian.md/download)
+
 [Discord](https://discord.com/)
 
 [Vencord](https://vencord.dev/download/)
