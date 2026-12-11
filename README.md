@@ -80,11 +80,11 @@ Windows Apps:
 
 ### ViveTool (September 2026 / KB5120998):
 ```
-vivetool /enable /id:61161244
+.\viveTool.exe /enable /id:61161244
 ```
 
 ```
-vivetool /enable /id:61754985,62762248,62353331,59213768,60813048,61090762,59728252,27829265,61457898,61934903,49453572
+.\viveTool.exe /enable /id:61754985,62762248,62353331,59213768,60813048,61090762,59728252,27829265,61457898,61934903,49453572
 ```
 
 [ViVe Tool](https://github.com/thebookisclosed/ViVe/releases/latest)
