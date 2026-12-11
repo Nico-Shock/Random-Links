@@ -22,11 +22,15 @@ Windows Apps:
 
 [Python](https://www.python.org/downloads/)
 
+[PowerShell 7](https://learn.microsoft.com/powershell/scripting/install/installing-powershell-on-windows)
+
 [PowerToys](https://apps.microsoft.com/detail/xp89dcgq3k6vld?hl=de-DE&gl=DE)
 
 [To Do](https://apps.microsoft.com/detail/9nblggh5r558?hl=de-DE&gl=DE)
 
 [Obsidian](https://obsidian.md/download)
+
+[Wispr Flow](https://wisprflow.ai/)
 
 [Discord](https://discord.com/)
 
